@@ -1,0 +1,28 @@
+id: examiner-rubric-tmpl
+name: Interview Rubric (MVP)
+version: 0.1
+output:
+  format: markdown
+  filename: docs/learning/examiner-rubric.md
+template: |
+  # Interview Rubric — {{topic}}
+
+  점수는 0~2점(0 부족 / 1 부분 / 2 충분)으로 채점
+
+  ## 1) 설명(Explain)
+  - 핵심 개념/경계/흐름을 말로 설명할 수 있는가?
+  - 전제/조건을 명시했는가?
+
+  ## 2) 구현(Implement)
+  - 아주 작은 재현/실험을 설계하고 실행할 수 있는가?
+
+  ## 3) 진단(Diagnose)
+  - 흔한 실수 2개를 말하고, 어떻게 디버깅할지 말할 수 있는가?
+
+  ## 4) 비교(Compare)
+  - 대안/트레이드오프를 2개 이상 비교할 수 있는가?
+
+  ## 총평
+  - 강점:
+  - 약점(틀린 부분):
+  - 다음 액션(1개):

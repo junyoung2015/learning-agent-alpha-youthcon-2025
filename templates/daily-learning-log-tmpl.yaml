@@ -1,0 +1,44 @@
+id: daily-learning-log-tmpl
+name: Daily Learning Log (MVP)
+version: 0.1
+output:
+  format: markdown
+  filename: docs/learning/daily-log.md
+template: |
+  # Daily Learning Log — {{date}}
+
+  ## 1) 오늘의 주제
+  - Topic: {{topic}}
+  - Goal: {{goal}}
+
+  ## 2) 5줄 설명 (인출)
+  1. {{line1}}
+  2. {{line2}}
+  3. {{line3}}
+  4. {{line4}}
+  5. {{line5}}
+
+  ## 3) 틀린 부분 찾기 (Skeptic)
+  - 숨은 가정(assumptions):  
+    - ...
+  - 오해 가능(misconceptions):  
+    - ...
+  - 반례/엣지케이스(counterexamples):  
+    - ...
+
+  ## 4) 오늘 고칠 “틀린 부분 1개”
+  - 선택: {{chosen_gap}}
+  - 이유: {{why}}
+
+  ## 5) 미니 실험/빌드 (Builder)
+  - 실험/코드 계획:
+  - 결과(로그/스크린샷/메모):
+  - 결론(업데이트된 설명 2~3문장):
+
+  ## 6) [VERIFY] 목록 (Librarian)
+  - [VERIFY] ...
+
+  ## 7) 내일/3일/7일 재출제용 질문 씨앗 (Examiner)
+  - Q1:
+  - Q2:
+  - Q3:

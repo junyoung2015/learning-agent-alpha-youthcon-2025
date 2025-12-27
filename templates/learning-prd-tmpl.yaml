@@ -1,0 +1,38 @@
+id: learning-prd-tmpl
+name: Learning PRD (MVP)
+version: 0.1
+output:
+  format: markdown
+  filename: docs/learning/learning-prd.md
+template: |
+  # Learning PRD — {{topic}}
+
+  ## 0) Why now
+  - 왜 지금 이 주제를 배우는가?
+  - 어떤 상황/업무/프로젝트에서 쓰이나?
+
+  ## 1) Constraints
+  - 하루 시간(권장 30~60분): {{timebox}}
+  - 기간(예: 1주): {{duration}}
+  - 금지/주의: (정답 바로 보기 금지, 인출 우선, 등)
+
+  ## 2) Success Criteria (4축)
+  - 설명(Explain): 3분 설명(녹음/텍스트)으로 말할 수 있다.
+  - 구현(Implement): 미니 실험/코드 1개로 재현/증명할 수 있다.
+  - 진단(Diagnose): 자주 나는 오류/실수 포인트 2개를 진단할 수 있다.
+  - 비교(Compare): 대안/트레이드오프 2개를 비교해 말할 수 있다.
+
+  ## 3) Study Stories (1주 스프린트 예시)
+  - Story 1: 3분 설명(인출) + 틀린 부분 5개 찾기
+  - Story 2: 질문 10개 만들기(약점 지도)
+  - Story 3: 미니 실험/빌드(틀린 부분 1개 증명)
+  - Story 4: 10분 면접(Q&A + 루브릭)
+  - Story 5: 전이 문제(응용) 1개
+
+  ## 4) Verification Gate
+  - 근거 없는 문장은 `[VERIFY]`
+  - 가능하면 1차 자료(공식문서/스펙) 링크
+  - 실험/테스트로 확인 가능한지 기록
+
+  ## 5) Backlog (내일 할 틀린 부분들)
+  - [ ] ...

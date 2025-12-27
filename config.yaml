@@ -1,0 +1,8 @@
+name: bmad-learning-mvp
+version: 0.1.0
+short-title: Learning MVP Pack
+description: >
+  MVP expansion pack for using BMAD-style agents as a learning system:
+  retrieval-first, gap finding, verification gate, interview/quiz, and tiny experiments.
+author: you
+slashPrefix: bmadLearn
